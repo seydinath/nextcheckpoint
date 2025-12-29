@@ -1,0 +1,60 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #fafafa;
+}
+
+.main {
+  flex: 1;
+  padding: 5rem 1rem;
+}
+
+.container {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #18181b;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: #52525b;
+  margin-bottom: 3rem;
+  line-height: 1.75;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    background-color: #000;
+  }
+
+  .title {
+    color: white;
+  }
+
+  .subtitle {
+    color: #a1a1aa;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.25rem;
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
+  }
+}
